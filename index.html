@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RIDBY GAMING SIDE - Pro Sensi Tool</title>
+    <!-- Google Gaming Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Teko:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glow-bg"></div>
+    <div class="card">
+        <div class="brand-header">
+            <span class="badge">OFFICIAL TOOL</span>
+            <h1 class="main-title">RIDBY GAMING SIDE</h1>
+        </div>
+
+        <h2>⚡ SENSI GENERATOR</h2>
+        
+        <div class="input-group">
+            <label>SELECT BRAND</label>
+            <select id="brandSelect" onchange="loadModels()">
+                <option value="">-- SELECT BRAND --</option>
+                <option value="Xiaomi">Xiaomi / Redmi / POCO</option>
+                <option value="Samsung">Samsung</option>
+                <option value="Realme">Realme</option>
+                <option value="Infinix">Infinix</option>
+                <option value="TECNO">TECNO</option>
+                <option value="Vivo">Vivo / iQOO</option>
+                <option value="Motorola">Motorola</option>
+                <option value="iPhone">iPhone (Apple)</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>SELECT MODEL</label>
+            <select id="modelSelect">
+                <option value="">-- FIRST SELECT BRAND --</option>
+            </select>
+        </div>
+
+        <button onclick="getSensi()">GET BEST SENSI 🎯</button>
+
+        <div id="result" class="result"></div>
+
+        <div class="footer-tag">
+            DEVELOPED BY <span>RIDBY GAMING SIDE</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
